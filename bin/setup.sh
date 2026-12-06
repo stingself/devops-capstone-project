@@ -1,7 +1,7 @@
 #!/bin/bash
 echo "****************************************"
 echo " Setting up Capstone Environment"
-echo "6666666666666666666666666666666666666666"
+echo "666666666666666666666666666666666666666 "
 
 echo "Installing Python 3.8 and Virtual Environment"
 sudo apt-get update
